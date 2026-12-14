@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  A synthetic CS-Local 1.0 document. Exampleton is not a real place, and every word of its
+  text is written for this example: it is short on purpose, so each part of the format can be
+  read in a few lines. For a real code, see lowell-ma.local.xml, an excerpt of Lowell's.
+
+  It shows, in one file:
+    - two instruments of different kinds in one code: a bylaw Town Meeting adopted and a
+      regulation the Planning Board made under a statute (sections 1 and 2 of the spec)
+    - typed notes: a source credit with its amendment event, an editorial note, and general
+      references (section 5)
+    - provisions on the books but not in force: one repealed, and a reserved range that one
+      heading stands for (section 6)
+    - glossary entries naming their term, one of them scoped to the section it governs
+      (section 7)
+    - a use schedule and a dimensional schedule as tables, with the attributes of section 9
+    - a sixth rung below a section (section 3.1)
+  validate_local.py passes it on all four layers.
+-->
+<local:code xmlns:local="https://code.communityscale.io/ns/local/1.0"
+            xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+
+  <local:jurisdiction>
+    <local:place state="MA" type="town">Exampleton</local:place>
+    <local:enablingFramework>/us-ma/act/mgl</local:enablingFramework>
+  </local:jurisdiction>
+
+  <local:profile citation="article-section" enumeration="eastern-bracket" containers="chapter-article"/>
+
+  <references source="#communityscale">
+    <TLCOrganization eId="org_town_meeting" href="/ontology/organization/town-meeting" showAs="Town Meeting"/>
+    <TLCOrganization eId="org_planning_board" href="/ontology/organization/planning-board" showAs="Planning Board"/>
+    <TLCConcept eId="dist_r1" href="/ontology/district/r1" showAs="Residence 1"/>
+    <TLCConcept eId="dist_vc" href="/ontology/district/vc" showAs="Village Center"/>
+  </references>
+
+  <!-- 1. A bylaw. Town Meeting adopted it, and only Town Meeting can change it. -->
+  <local:instrument type="bylaw" eId="chp_zoning">
+    <local:adoption>
+      <local:body role="legislative" refersTo="#org_town_meeting">Town Meeting</local:body>
+      <local:procedure amendedBy="town-meeting-article" hearing="required" majority="two-thirds"
+                       review="ma-attorney-general"/>
+      <local:date date="1972-05-01" type="adoption"/>
+    </local:adoption>
+    <meta>
+      <identification source="#communityscale">
+        <FRBRWork>
+          <FRBRthis value="/us-ma/exampleton/bylaw/zoning/!main"/>
+          <FRBRuri value="/us-ma/exampleton/bylaw/zoning"/>
+          <FRBRdate date="1972-05-01" name="adoption"/>
+          <FRBRauthor href="#org_town_meeting" as="#author"/>
+          <FRBRcountry value="us-ma"/>
+          <FRBRsubtype value="bylaw"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/us-ma/exampleton/bylaw/zoning/eng@2026-05-04/!main"/>
+          <FRBRuri value="/us-ma/exampleton/bylaw/zoning/eng@2026-05-04"/>
+          <FRBRdate date="2026-05-04" name="codeDate"/>
+          <FRBRauthor href="#communityscale" as="#editor"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+      </identification>
+      <proprietary source="#communityscale">
+        <!-- Converted from a file, so the file is named, and nothing but its name. -->
+        <local:source document="exampleton-zoning-2026.pdf" codeDate="May 2026"/>
+      </proprietary>
+    </meta>
+
+    <num>Zoning</num>
+    <heading>Zoning Bylaw</heading>
+
+    <local:generalReferences>
+      <p>Subdivision of land, see the Planning Board's Site Plan Rules.</p>
+    </local:generalReferences>
+
+    <body>
+      <article eId="chp_zoning__art_1">
+        <num>1</num>
+        <heading>General Provisions</heading>
+
+        <section eId="sec_1.1">
+          <num>1.1</num>
+          <heading>Purpose</heading>
+          <local:sourceCredit>
+            <local:asPublished>[Amended 5-6-2024 ATM by Art. 12]</local:asPublished>
+            <local:event date="2024-05-06" type="amendment" by="#org_town_meeting" instrument="Art. 12"/>
+          </local:sourceCredit>
+          <content>
+            <p>This bylaw regulates the use of land and buildings in the Town of Exampleton.</p>
+          </content>
+        </section>
+
+        <section eId="sec_1.2">
+          <num>1.2</num>
+          <heading>Applicability</heading>
+          <subsection eId="sec_1.2__subsec_a">
+            <num>A.</num>
+            <content>
+              <p>No building shall be erected in the <ref href="#dist_r1" refersTo="#dist_r1">Residence 1</ref>
+              district except as this bylaw allows.</p>
+            </content>
+          </subsection>
+          <!-- On the books, not in force. A reader following an old citation lands here. -->
+          <subsection eId="sec_1.2__subsec_b" local:inForce="false" local:disposition="repealed">
+            <num>B.</num>
+            <content><p>[Repealed 5-1-2017 ATM by Art. 8.]</p></content>
+          </subsection>
+        </section>
+      </article>
+
+      <article eId="chp_zoning__art_2">
+        <num>2</num>
+        <heading>Definitions</heading>
+
+        <section eId="sec_2.1">
+          <num>2.1</num>
+          <heading>Definitions</heading>
+          <local:editorialNote>
+            <p>A term defined for one section governs within that section only.</p>
+          </local:editorialNote>
+          <hcontainer name="definition" eId="sec_2.1__def_dwelling-unit">
+            <content>
+              <p local:term="Dwelling unit"><def refersTo="#term_dwelling-unit">Dwelling unit</def> means
+              one or more rooms used as living quarters by one household.</p>
+            </content>
+          </hcontainer>
+          <!-- Filed in the general glossary, but the code says it governs only § 4.1. -->
+          <hcontainer name="definition" eId="sec_2.1__def_height" local:scope="#sec_4.1">
+            <content>
+              <p local:term="Height"><def refersTo="#term_height">Height</def> means, for the purposes
+              of Section 4.1, the vertical distance from the average finished grade to the
+              highest point of the roof.</p>
+            </content>
+          </hcontainer>
+        </section>
+      </article>
+
+      <article eId="chp_zoning__art_3">
+        <num>3</num>
+        <heading>Use Regulations</heading>
+
+        <section eId="sec_3.1">
+          <num>3.1</num>
+          <heading>Table of Uses</heading>
+          <content>
+            <p>Y means the use is allowed, SP that it needs a special permit, and N that it is not
+            allowed.</p>
+            <table eId="sec_3.1__table_1" local:schedule="use">
+              <tr><th><p>Use</p></th><th><p>R1</p></th><th><p>VC</p></th></tr>
+              <tr local:role="category"><th colspan="3"><p>A. Residential uses</p></th></tr>
+              <tr local:row="use_1"><td><p>1. One dwelling unit</p></td><td><p>Y</p></td><td><p>Y</p></td></tr>
+              <tr local:row="use_2"><td><p>2. Two dwelling units</p></td><td><p>SP</p></td><td><p>Y</p></td></tr>
+              <tr local:role="category"><th colspan="3"><p>B. Business uses</p></th></tr>
+              <tr local:row="use_3"><td><p>3. Retail store</p></td><td><p>N</p></td><td><p>Y</p></td></tr>
+            </table>
+          </content>
+        </section>
+
+        <!-- One heading standing for a block of numbers. A citation to § 3.5 resolves here,
+             and the reader is told the number is deliberately empty, not missing. -->
+        <section eId="sec_3.2_thru_3.9" local:disposition="reserved" local:inForce="false"
+                 local:coversFrom="3.2" local:coversTo="3.9">
+          <num>3.2-3.9</num>
+          <heading>Reserved</heading>
+          <content><p/></content>
+        </section>
+      </article>
+
+      <article eId="chp_zoning__art_4">
+        <num>4</num>
+        <heading>Dimensional Regulations</heading>
+
+        <section eId="sec_4.1">
+          <num>4.1</num>
+          <heading>Table of Dimensional Regulations</heading>
+          <content>
+            <table eId="sec_4.1__table_1" local:schedule="dimensional">
+              <tr><th><p>District</p></th><th><p>Minimum lot area (sq ft)</p></th><th><p>Maximum height (ft)</p></th></tr>
+              <tr><td><p>R1</p></td><td><p>20,000</p></td><td><p>35</p></td></tr>
+              <tr><td><p>VC</p></td><td><p>5,000</p></td><td><p>40</p></td></tr>
+            </table>
+          </content>
+        </section>
+      </article>
+    </body>
+  </local:instrument>
+
+  <!-- 2. A regulation. The Planning Board made it under a statute, and the board alone can
+       change it, by its own vote. -->
+  <local:instrument type="regulation" eId="chp_site-plan">
+    <local:adoption>
+      <local:body role="administrative" refersTo="#org_planning_board">Planning Board</local:body>
+      <local:authority href="/us-ma/act/mgl/40A/9">MGL c. 40A, § 9</local:authority>
+      <local:procedure amendedBy="board-vote" hearing="required" majority="simple"/>
+      <local:date date="2015-03-12" type="adoption"/>
+    </local:adoption>
+    <meta>
+      <identification source="#communityscale">
+        <FRBRWork>
+          <FRBRthis value="/us-ma/exampleton/regulation/site-plan/!main"/>
+          <FRBRuri value="/us-ma/exampleton/regulation/site-plan"/>
+          <FRBRdate date="2015-03-12" name="adoption"/>
+          <FRBRauthor href="#org_planning_board" as="#author"/>
+          <FRBRcountry value="us-ma"/>
+          <FRBRsubtype value="regulation"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/us-ma/exampleton/regulation/site-plan/eng@2026-05-04/!main"/>
+          <FRBRuri value="/us-ma/exampleton/regulation/site-plan/eng@2026-05-04"/>
+          <FRBRdate date="2026-05-04" name="codeDate"/>
+          <FRBRauthor href="#communityscale" as="#editor"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+      </identification>
+    </meta>
+
+    <num>SPR</num>
+    <heading>Site Plan Rules</heading>
+
+    <body>
+      <article eId="chp_site-plan__art_1">
+        <num>1</num>
+        <heading>Submittals</heading>
+        <!-- Depth past Akoma Ntoso's fifth rung: the sixth is an hcontainer carrying its depth. -->
+        <section eId="sec_spr-1.1">
+          <num>1.1</num>
+          <heading>Plan contents</heading>
+          <subsection eId="sec_spr-1.1__subsec_a">
+            <num>A.</num>
+            <paragraph eId="sec_spr-1.1__subsec_a__para_1">
+              <num>(1)</num>
+              <subparagraph eId="sec_spr-1.1__subsec_a__para_1__subpara_a">
+                <num>(a)</num>
+                <point eId="sec_spr-1.1__subsec_a__para_1__subpara_a__point_1">
+                  <num>[1]</num>
+                  <indent eId="sec_spr-1.1__subsec_a__para_1__subpara_a__point_1__indent_a">
+                    <num>[a]</num>
+                    <hcontainer name="level" local:depth="6"
+                                eId="sec_spr-1.1__subsec_a__para_1__subpara_a__point_1__indent_a__level_i">
+                      <num>i.</num>
+                      <content><p>The location of every existing tree of twelve inches or more in diameter.</p></content>
+                    </hcontainer>
+                  </indent>
+                </point>
+              </subparagraph>
+            </paragraph>
+          </subsection>
+        </section>
+      </article>
+    </body>
+  </local:instrument>
+</local:code>

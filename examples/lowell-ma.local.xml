@@ -1,0 +1,2873 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+  An excerpt of a real code: Lowell, Massachusetts, Chapter 290 (Zoning) as adopted, the
+  expression of 2026-09-22 that code.communityscale.io publishes. Nothing is reworded. To keep
+  it short, the excerpt keeps five sections, the first six entries of the glossary (section 2),
+  and the opening rows of four schedules: the dimensional table (section 5.1), a parking table
+  (section 6.1.4), the residential uses of the Table of Uses (section 12), and the Table of
+  Accessory Uses (section 13). Everything else is left out, and a reference to a provision
+  left out is kept as its words. Each schedule is a table carrying the attributes of section 9
+  of the specification. Made by cutting the published file, never by editing it; validate_local.py
+  passes it on all four layers.
+-->
+<local:code xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:local="https://code.communityscale.io/ns/local/1.0">
+ <local:jurisdiction>
+  <local:place state="MA" type="city">Lowell</local:place>
+  <local:enablingFramework>/us-ma/act/mgl</local:enablingFramework>
+ </local:jurisdiction>
+ <local:profile citation="article-section" enumeration="outline-decimal" containers="chapter-article" />
+ <references source="#communityscale">
+  <TLCConcept eId="dist_ssf" href="/ontology/district/ssf" showAs="Suburban Neighborhood Single Family" />
+  <TLCConcept eId="dist_smf" href="/ontology/district/smf" showAs="Suburban Neighborhood Multi Family" />
+  <TLCConcept eId="dist_tsf" href="/ontology/district/tsf" showAs="Traditional Neighborhood Single Family" />
+  <TLCConcept eId="dist_ttf" href="/ontology/district/ttf" showAs="Traditional Neighborhood Two Family" />
+  <TLCConcept eId="dist_tmf" href="/ontology/district/tmf" showAs="Traditional Neighborhood Multi-Family" />
+  <TLCConcept eId="dist_usf" href="/ontology/district/usf" showAs="Urban Neighborhood Single Family" />
+  <TLCConcept eId="dist_umf" href="/ontology/district/umf" showAs="Urban Neighborhood Multi-Family" />
+  <TLCConcept eId="dist_rr" href="/ontology/district/rr" showAs="Regional Retail District" />
+  <TLCConcept eId="dist_smu" href="/ontology/district/smu" showAs="Suburban Mixed-Use District" />
+  <TLCConcept eId="dist_nb" href="/ontology/district/nb" showAs="Neighborhood Business District" />
+  <TLCConcept eId="dist_tmu" href="/ontology/district/tmu" showAs="Traditional Mixed-Use District" />
+  <TLCConcept eId="dist_dmu" href="/ontology/district/dmu" showAs="Downtown Mixed-Use District" />
+  <TLCConcept eId="dist_umu" href="/ontology/district/umu" showAs="Urban Mixed-Use District" />
+  <TLCConcept eId="dist_op" href="/ontology/district/op" showAs="Office/Research Park" />
+  <TLCConcept eId="dist_li" href="/ontology/district/li" showAs="Light Industry, Manufacturing, &amp; Storage" />
+  <TLCConcept eId="dist_gi" href="/ontology/district/gi" showAs="General Industry" />
+  <TLCConcept eId="dist_hrc" href="/ontology/district/hrc" showAs="High-Rise Commercial District" />
+  <TLCConcept eId="dist_inst" href="/ontology/district/inst" showAs="Institutional Mixed-Use District" />
+  <TLCConcept eId="dist_pdmi" href="/ontology/district/pdmi" showAs="Planned Development – Medical/Institutional" />
+  <TLCConcept eId="dist_hcd" href="/ontology/district/hcd" showAs="Hamilton Canal District Form-Based Code" />
+  <TLCConcept eId="dist_aod" href="/ontology/overlay/aod" showAs="Artist Overlay District" />
+  <TLCConcept eId="dist_mfoh" href="/ontology/overlay/mfoh" showAs="Multi-family Overlay – High Rise" />
+  <TLCConcept eId="dist_mfom" href="/ontology/overlay/mfom" showAs="Multi-family Overlay – Mid Rise" />
+  <TLCConcept eId="dist_mfon" href="/ontology/overlay/mfon" showAs="Multi-family Overlay – Neighborhood" />
+  <TLCConcept eId="dist_sgod" href="/ontology/overlay/sgod" showAs="Downtown Lowell Smart Growth Overlay District" />
+  <TLCConcept eId="dist_dod" href="/ontology/overlay/dod" showAs="Downtown Overlay District" />
+  <TLCOrganization eId="org_lowell_city_council" href="/ontology/organization/lowell-city-council" showAs="Lowell City Council" />
+ </references>
+ <local:instrument type="ordinance" eId="chp_290">
+  <local:adoption>
+   <local:body role="legislative" refersTo="#org_lowell_city_council">Lowell City Council</local:body>
+   <local:authority href="/us-ma/act/mgl/40A">MGL c. 40A</local:authority>
+   <local:procedure amendedBy="council-ordinance" hearing="required" majority="two-thirds" />
+   <local:date date="December 7, 2004" type="adoption" />
+  </local:adoption>
+  <meta>
+   <identification source="#communityscale">
+    <FRBRWork>
+     <FRBRthis value="/us-ma/lowell/ordinance/zoning/!main" />
+     <FRBRuri value="/us-ma/lowell/ordinance/zoning" />
+     <FRBRauthor href="#org_lowell_city_council" as="#author" />
+     <FRBRcountry value="us-ma" />
+     <FRBRsubtype value="ordinance" />
+    </FRBRWork>
+    <FRBRExpression>
+     <FRBRthis value="/us-ma/lowell/ordinance/zoning/eng@september-22-2026/!main" />
+     <FRBRuri value="/us-ma/lowell/ordinance/zoning/eng@september-22-2026" />
+     <FRBRdate date="2026-09-22" name="amendment" />
+     <FRBRauthor href="#communityscale" as="#editor" />
+     <FRBRlanguage language="eng" />
+    </FRBRExpression>
+   </identification>
+   <proprietary source="#communityscale">
+    <local:source codeDate="March 10, 2026" />
+   </proprietary>
+   <lifecycle source="#communityscale">
+    <eventRef eId="event_ord_1" date="2011-05-17" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_2" date="2006-04-18" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_3" date="2007-04-03" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_4" date="2017-03-22" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_5" date="2013-10-22" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_6" date="2005-11-29" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_7" date="2013-06-11" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_8" date="2004-07-13" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_9" date="2017-12-12" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_10" date="2010-11-16" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_11" date="2007-11-13" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_12" date="2010-05-25" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_13" date="2006-10-31" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_14" date="2013-03-12" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_15" date="2009-11-24" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_16" date="2016-08-24" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_17" date="2022-01-11" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_18" date="2025-05-06" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_19" date="2007-08-28" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_20" date="2012-02-07" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_21" date="2008-08-26" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_22" date="2023-10-24" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_23" date="2009-02-24" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_24" date="2011-09-13" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_25" date="2018-05-22" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_26" date="2016-05-02" type="amendment" source="#org_lowell_city_council" />
+    <eventRef eId="event_ord_2026-09-22" date="2026-09-22" type="amendment" source="#org_lowell_city_council" />
+   </lifecycle>
+   <analysis source="#communityscale">
+    <passiveModifications>
+     <textualMod eId="mod_1" type="substitution">
+      <source href="#event_ord_1" />
+      <destination href="#sec_1.7__subsec_1__para_k" />
+     </textualMod>
+     <textualMod eId="mod_2" type="substitution">
+      <source href="#event_ord_2" />
+      <destination href="#sec_4.2__subsec_1" />
+     </textualMod>
+     <textualMod eId="mod_3" type="substitution">
+      <source href="#event_ord_3" />
+      <destination href="#sec_4.2__subsec_2" />
+     </textualMod>
+     <textualMod eId="mod_4" type="substitution">
+      <source href="#event_ord_3" />
+      <destination href="#sec_4.2__subsec_3" />
+     </textualMod>
+     <textualMod eId="mod_5" type="substitution">
+      <source href="#event_ord_3" />
+      <destination href="#sec_4.3__subsec_3__para_1" />
+     </textualMod>
+     <textualMod eId="mod_6" type="substitution">
+      <source href="#event_ord_4" />
+      <destination href="#sec_4.3__subsec_5__para_6__subpara_a" />
+     </textualMod>
+     <textualMod eId="mod_7" type="substitution">
+      <source href="#event_ord_5" />
+      <destination href="#sec_4.3__subsec_6__para_3" />
+     </textualMod>
+     <textualMod eId="mod_8" type="substitution">
+      <source href="#event_ord_6" />
+      <destination href="#sec_4.3__subsec_7__para_2" />
+     </textualMod>
+     <textualMod eId="mod_9" type="substitution">
+      <source href="#event_ord_6" />
+      <destination href="#sec_4.5__subsec_6__para_f" />
+     </textualMod>
+     <textualMod eId="mod_10" type="substitution">
+      <source href="#event_ord_7" />
+      <destination href="#sec_4.5__subsec_6__para_g" />
+     </textualMod>
+     <textualMod eId="mod_11" type="substitution">
+      <source href="#event_ord_6" />
+      <destination href="#sec_4.5__subsec_8" />
+     </textualMod>
+     <textualMod eId="mod_12" type="substitution">
+      <source href="#event_ord_6" />
+      <destination href="#sec_4.5__subsec_8__para_1" />
+     </textualMod>
+     <textualMod eId="mod_13" type="substitution">
+      <source href="#event_ord_3" />
+      <destination href="#sec_4.5__subsec_10" />
+     </textualMod>
+     <textualMod eId="mod_14" type="substitution">
+      <source href="#event_ord_6" />
+      <destination href="#sec_5.1__subsec_1__para_2" />
+     </textualMod>
+     <textualMod eId="mod_15" type="substitution">
+      <source href="#event_ord_8" />
+      <destination href="#sec_5.1__subsec_5" />
+     </textualMod>
+     <textualMod eId="mod_16" type="substitution">
+      <source href="#event_ord_6" />
+      <destination href="#sec_5.1__subsec_5__para_6" />
+     </textualMod>
+     <textualMod eId="mod_17" type="substitution">
+      <source href="#event_ord_6" />
+      <destination href="#sec_5.1__subsec_3" />
+     </textualMod>
+     <textualMod eId="mod_18" type="substitution">
+      <source href="#event_ord_9" />
+      <destination href="#sec_5.1__subsec_6" />
+     </textualMod>
+     <textualMod eId="mod_19" type="substitution">
+      <source href="#event_ord_9" />
+      <destination href="#sec_5.1__subsec_6__para_1" />
+     </textualMod>
+     <textualMod eId="mod_20" type="substitution">
+      <source href="#event_ord_9" />
+      <destination href="#sec_5.1__subsec_6__para_2" />
+     </textualMod>
+     <textualMod eId="mod_21" type="substitution">
+      <source href="#event_ord_3" />
+      <destination href="#sec_5.1__subsec_6__para_3" />
+     </textualMod>
+     <textualMod eId="mod_22" type="substitution">
+      <source href="#event_ord_9" />
+      <destination href="#sec_5.1__subsec_6__para_3" />
+     </textualMod>
+     <textualMod eId="mod_23" type="substitution">
+      <source href="#event_ord_2" />
+      <destination href="#sec_5.1__subsec_7__para_1" />
+     </textualMod>
+     <textualMod eId="mod_24" type="substitution">
+      <source href="#event_ord_3" />
+      <destination href="#sec_5.1__subsec_9" />
+     </textualMod>
+     <textualMod eId="mod_25" type="substitution">
+      <source href="#event_ord_7" />
+      <destination href="#sec_5.1__subsec_10" />
+     </textualMod>
+     <textualMod eId="mod_26" type="substitution">
+      <source href="#event_ord_6" />
+      <destination href="#sec_5.2__subsec_2" />
+     </textualMod>
+     <textualMod eId="mod_27" type="substitution">
+      <source href="#event_ord_2" />
+      <destination href="#sec_5.2__subsec_6__para_1" />
+     </textualMod>
+     <textualMod eId="mod_28" type="substitution">
+      <source href="#event_ord_9" />
+      <destination href="#sec_5.3__subsec_1__para_1" />
+     </textualMod>
+     <textualMod eId="mod_29" type="substitution">
+      <source href="#event_ord_6" />
+      <destination href="#sec_5.3__subsec_3__para_1" />
+     </textualMod>
+     <textualMod eId="mod_30" type="substitution">
+      <source href="#event_ord_3" />
+      <destination href="#sec_6.1__subsec_2" />
+     </textualMod>
+     <textualMod eId="mod_31" type="substitution">
+      <source href="#event_ord_9" />
+      <destination href="#sec_6.1__subsec_5__para_1__subpara_a" />
+     </textualMod>
+     <textualMod eId="mod_32" type="substitution">
+      <source href="#event_ord_3" />
+      <destination href="#sec_6.1__subsec_5__para_5" />
+     </textualMod>
+     <textualMod eId="mod_33" type="substitution">
+      <source href="#event_ord_2" />
+      <destination href="#sec_6.1__subsec_6__para_5" />
+     </textualMod>
+     <textualMod eId="mod_34" type="substitution">
+      <source href="#event_ord_2" />
+      <destination href="#sec_6.1__subsec_6__para_6" />
+     </textualMod>
+     <textualMod eId="mod_35" type="substitution">
+      <source href="#event_ord_2" />
+      <destination href="#sec_6.1__subsec_6__para_7" />
+     </textualMod>
+     <textualMod eId="mod_36" type="substitution">
+      <source href="#event_ord_2" />
+      <destination href="#sec_6.1__subsec_6__para_8" />
+     </textualMod>
+     <textualMod eId="mod_37" type="substitution">
+      <source href="#event_ord_10" />
+      <destination href="#sec_6.1__subsec_6__para_8" />
+     </textualMod>
+     <textualMod eId="mod_38" type="substitution">
+      <source href="#event_ord_9" />
+      <destination href="#sec_6.1__subsec_6__para_b" />
+     </textualMod>
+     <textualMod eId="mod_39" type="substitution">
+      <source href="#event_ord_11" />
+      <destination href="#sec_6.1__subsec_7__para_2" />
+     </textualMod>
+     <textualMod eId="mod_40" type="substitution">
+      <source href="#event_ord_3" />
+      <destination href="#sec_6.1__subsec_7" />
+     </textualMod>
+     <textualMod eId="mod_41" type="substitution">
+      <source href="#event_ord_6" />
+      <destination href="#sec_6.1__subsec_8" />
+     </textualMod>
+     <textualMod eId="mod_42" type="substitution">
+      <source href="#event_ord_12" />
+      <destination href="#sec_6.1__subsec_8" />
+     </textualMod>
+     <textualMod eId="mod_43" type="substitution">
+      <source href="#event_ord_12" />
+      <destination href="#sec_6.1__subsec_11__para_5" />
+     </textualMod>
+     <textualMod eId="mod_44" type="substitution">
+      <source href="#event_ord_12" />
+      <destination href="#sec_6.1__subsec_11__para_6" />
+     </textualMod>
+     <textualMod eId="mod_45" type="substitution">
+      <source href="#event_ord_10" />
+      <destination href="#sec_6.1__subsec_11" />
+     </textualMod>
+     <textualMod eId="mod_46" type="substitution">
+      <source href="#event_ord_8" />
+      <destination href="#sec_6.3__subsec_1__para_12" />
+     </textualMod>
+     <textualMod eId="mod_47" type="substitution">
+      <source href="#event_ord_13" />
+      <destination href="#sec_6.3__subsec_1__para_20" />
+     </textualMod>
+     <textualMod eId="mod_48" type="substitution">
+      <source href="#event_ord_9" />
+      <destination href="#sec_6.3__subsec_1__para_20__subpara_c" />
+     </textualMod>
+     <textualMod eId="mod_49" type="substitution">
+      <source href="#event_ord_3" />
+      <destination href="#sec_6.3__subsec_3__para_d" />
+     </textualMod>
+     <textualMod eId="mod_50" type="substitution">
+      <source href="#event_ord_3" />
+      <destination href="#sec_6.7__subsec_1" />
+     </textualMod>
+     <textualMod eId="mod_51" type="substitution">
+      <source href="#event_ord_8" />
+      <destination href="#sec_7.2__subsec_1__para_1" />
+     </textualMod>
+     <textualMod eId="mod_52" type="substitution">
+      <source href="#event_ord_9" />
+      <destination href="#sec_7.6__subsec_7__para_2__subpara_c" />
+     </textualMod>
+     <textualMod eId="mod_53" type="substitution">
+      <source href="#event_ord_14" />
+      <destination href="#sec_7.7__subsec_2" />
+     </textualMod>
+     <textualMod eId="mod_54" type="substitution">
+      <source href="#event_ord_2" />
+      <destination href="#sec_7.7__subsec_4__para_2" />
+     </textualMod>
+     <textualMod eId="mod_55" type="substitution">
+      <source href="#event_ord_15" />
+      <destination href="#sec_7.8__subsec_3__para_d" />
+     </textualMod>
+     <textualMod eId="mod_56" type="substitution">
+      <source href="#event_ord_9" />
+      <destination href="#sec_8.1__subsec_2__para_1" />
+     </textualMod>
+     <textualMod eId="mod_57" type="substitution">
+      <source href="#event_ord_11" />
+      <destination href="#sec_8.1__subsec_2__para_1__subpara_c" />
+     </textualMod>
+     <textualMod eId="mod_58" type="substitution">
+      <source href="#event_ord_11" />
+      <destination href="#sec_8.1__subsec_5" />
+     </textualMod>
+     <textualMod eId="mod_59" type="substitution">
+      <source href="#event_ord_12" />
+      <destination href="#sec_9.1__subsec_3" />
+     </textualMod>
+     <textualMod eId="mod_60" type="substitution">
+      <source href="#event_ord_16" />
+      <destination href="#sec_9.1__subsec_8__para_2__subpara_b" />
+     </textualMod>
+     <textualMod eId="mod_61" type="substitution">
+      <source href="#event_ord_12" />
+      <destination href="#sec_9.1__subsec_11" />
+     </textualMod>
+     <textualMod eId="mod_62" type="substitution">
+      <source href="#event_ord_17" />
+      <destination href="#sec_9.1__subsec_17__para_3" />
+     </textualMod>
+     <textualMod eId="mod_63" type="substitution">
+      <source href="#event_ord_18" />
+      <destination href="#sec_9.1__subsec_17__para_3" />
+     </textualMod>
+     <textualMod eId="mod_64" type="substitution">
+      <source href="#event_ord_6" />
+      <destination href="#sec_9.2__subsec_6" />
+     </textualMod>
+     <textualMod eId="mod_65" type="substitution">
+      <source href="#event_ord_9" />
+      <destination href="#sec_9.3__subsec_1-6" />
+     </textualMod>
+     <textualMod eId="mod_66" type="substitution">
+      <source href="#event_ord_19" />
+      <destination href="#sec_9.5__subsec_4" />
+     </textualMod>
+     <textualMod eId="mod_67" type="substitution">
+      <source href="#event_ord_20" />
+      <destination href="#sec_9.6__subsec_7__para_5" />
+     </textualMod>
+     <textualMod eId="mod_68" type="substitution">
+      <source href="#event_ord_21" />
+      <destination href="#sec_9.6__subsec_16" />
+     </textualMod>
+     <textualMod eId="mod_69" type="substitution">
+      <source href="#event_ord_22" />
+      <destination href="#sec_9.7" />
+     </textualMod>
+     <textualMod eId="mod_70" type="substitution">
+      <source href="#event_ord_22" />
+      <destination href="#sec_9.8" />
+     </textualMod>
+     <textualMod eId="mod_71" type="substitution">
+      <source href="#event_ord_22" />
+      <destination href="#sec_9.9" />
+     </textualMod>
+     <textualMod eId="mod_72" type="substitution">
+      <source href="#event_ord_23" />
+      <destination href="#sec_10" />
+     </textualMod>
+     <textualMod eId="mod_73" type="substitution">
+      <source href="#event_ord_23" />
+      <destination href="#sec_10.3" />
+     </textualMod>
+     <textualMod eId="mod_74" type="substitution">
+      <source href="#event_ord_13" />
+      <destination href="#sec_11.1__subsec_7" />
+     </textualMod>
+     <textualMod eId="mod_75" type="substitution">
+      <source href="#event_ord_24" />
+      <destination href="#sec_11.1__subsec_7" />
+     </textualMod>
+     <textualMod eId="mod_76" type="substitution">
+      <source href="#event_ord_24" />
+      <destination href="#sec_11.1__subsec_7__para_5" />
+     </textualMod>
+     <textualMod eId="mod_77" type="substitution">
+      <source href="#event_ord_8" />
+      <destination href="#sec_11.2__subsec_5" />
+     </textualMod>
+     <textualMod eId="mod_78" type="substitution">
+      <source href="#event_ord_13" />
+      <destination href="#sec_11.2__subsec_9" />
+     </textualMod>
+     <textualMod eId="mod_79" type="substitution">
+      <source href="#event_ord_4" />
+      <destination href="#sec_11.3__subsec_1" />
+     </textualMod>
+     <textualMod eId="mod_80" type="substitution">
+      <source href="#event_ord_2" />
+      <destination href="#sec_11.3__subsec_2a" />
+     </textualMod>
+     <textualMod eId="mod_81" type="substitution">
+      <source href="#event_ord_11" />
+      <destination href="#sec_11.3__subsec_2a" />
+     </textualMod>
+     <textualMod eId="mod_82" type="substitution">
+      <source href="#event_ord_13" />
+      <destination href="#sec_11.3__subsec_9" />
+     </textualMod>
+     <textualMod eId="mod_83" type="substitution">
+      <source href="#event_ord_9" />
+      <destination href="#sec_11.3__subsec_9" />
+     </textualMod>
+     <textualMod eId="mod_84" type="substitution">
+      <source href="#event_ord_9" />
+      <destination href="#sec_11.3__subsec_10" />
+     </textualMod>
+     <textualMod eId="mod_85" type="substitution">
+      <source href="#event_ord_3" />
+      <destination href="#sec_11.4__subsec_2__para_1__subpara_c" />
+     </textualMod>
+     <textualMod eId="mod_86" type="substitution">
+      <source href="#event_ord_3" />
+      <destination href="#sec_11.4__subsec_2__para_2" />
+     </textualMod>
+     <textualMod eId="mod_87" type="substitution">
+      <source href="#event_ord_15" />
+      <destination href="#sec_11.4__subsec_2__para_5" />
+     </textualMod>
+     <textualMod eId="mod_88" type="substitution">
+      <source href="#event_ord_12" />
+      <destination href="#sec_11.4__subsec_2__para_6" />
+     </textualMod>
+     <textualMod eId="mod_89" type="substitution">
+      <source href="#event_ord_9" />
+      <destination href="#sec_11.4__subsec_2__para_7" />
+     </textualMod>
+     <textualMod eId="mod_90" type="substitution">
+      <source href="#event_ord_25" />
+      <destination href="#sec_11.4__subsec_2__para_8" />
+     </textualMod>
+     <textualMod eId="mod_91" type="substitution">
+      <source href="#event_ord_6" />
+      <destination href="#sec_11.4__subsec_6__para_6__subpara_a" />
+     </textualMod>
+     <textualMod eId="mod_92" type="substitution">
+      <source href="#event_ord_11" />
+      <destination href="#sec_11.4__subsec_10__para_9" />
+     </textualMod>
+     <textualMod eId="mod_93" type="substitution">
+      <source href="#event_ord_13" />
+      <destination href="#sec_11.4__subsec_16" />
+     </textualMod>
+     <textualMod eId="mod_94" type="substitution">
+      <source href="#event_ord_26" />
+      <destination href="#sec_11.4__subsec_17__para_2__subpara_b" />
+     </textualMod>
+     <textualMod eId="mod_2026-09-22" type="substitution">
+      <source href="#event_ord_2026-09-22" />
+      <destination href="#sec_6.1__subsec_10" />
+     </textualMod>
+    </passiveModifications>
+   </analysis>
+  </meta>
+  <num>290</num>
+  <heading>Zoning</heading>
+  <body>
+   <article eId="chp_290__art_II">
+    <num>II</num>
+    <heading>Definitions</heading>
+    <section eId="sec_2" local:derivedFrom="article-II" refersTo="#dist_hrc">
+     <num>2</num>
+     <heading>Definitions</heading>
+     <content>
+      <p>For the purpose of this chapter, certain words and terms are hereby defined. The definitions set forth in the state building code of the city are also applicable, where appropriate, with respect to words and terms not defined herein. Words used in the present tense include the future; the singular number includes the plural and the plural the singular; the word "lot" includes "plot"; the word "building" includes "structure"; the word "occupied" includes the words "designed, arranged or intended to be occupied." Where the verb "use" is employed, it shall be construed as if followed by the words "or is intended, arranged, designed, built, altered, converted, rented or leased to be used"; the word "shall" is mandatory and is not directory. However, all definitions must be in conformity with G.L. c. 40A, as amended.</p>
+     </content>
+     <hcontainer eId="sec_2__def_abandoned-use" name="definition">
+      <content>
+       <p><def refersTo="#term_2_abandoned-use">ABANDONED USE</def> A use which has been discontinued for twenty-four (24) consecutive months.</p>
+      </content>
+     </hcontainer>
+     <hcontainer eId="sec_2__def_accessory-building" name="definition">
+      <content>
+       <p><def refersTo="#term_2_accessory-building">ACCESSORY BUILDING</def> A building devoted exclusively to a use subordinate to the principal use and, customarily, incidental to the principal use of the lot.</p>
+      </content>
+     </hcontainer>
+     <hcontainer eId="sec_2__def_accessory-sign" name="definition">
+      <content>
+       <p><def refersTo="#term_2_accessory-sign">ACCESSORY SIGN</def> A sign which is subordinate to the principal use and customarily incidental to, and on the same lot as, the principal use.</p>
+      </content>
+     </hcontainer>
+     <hcontainer eId="sec_2__def_accessory-use" name="definition">
+      <content>
+       <p><def refersTo="#term_2_accessory-use">ACCESSORY USE</def> A use subordinate to the principal use, and customarily incidental to, and on the same lot as the principal use.</p>
+      </content>
+     </hcontainer>
+     <hcontainer eId="sec_2__def_adult-day-care-facility" name="definition">
+      <content>
+       <p><def refersTo="#term_2_adult-day-care-facility">ADULT DAY CARE FACILITY</def> Staffing, facilities and programs which may include personal care services, recreational and social facilities and common dining facilities that are provided to individuals who are fifty-five (55) years or age or older and/or to disabled adults which are made available to such persons for a fee on a daily or part time basis. Such facilities may provide transportation services and shall not allow overnight stays.</p>
+      </content>
+     </hcontainer>
+     <hcontainer eId="sec_2__def_adult-entertainment-establishment" name="definition">
+      <content>
+       <p><def refersTo="#term_2_adult-entertainment-establishment">ADULT ENTERTAINMENT ESTABLISHMENT</def> Any of the following businesses:</p>
+      </content>
+     </hcontainer>
+     </section>
+   </article>
+   <article eId="chp_290__art_V">
+    <num>V</num>
+    <heading>Dimensional Requirements</heading>
+    <section eId="sec_5.1" refersTo="#dist_ssf #dist_smf #dist_tsf #dist_ttf #dist_tmf #dist_usf #dist_umf #dist_rr #dist_smu #dist_nb #dist_tmu #dist_dmu #dist_umu #dist_op #dist_li #dist_gi #dist_hrc #dist_inst #dist_aod">
+     <num>5.1</num>
+     <heading>Table of Dimensional Regulations</heading>
+     <intro>
+      <p>No building or structure shall be built nor shall any existing building or structure be enlarged which does not conform to the regulations as to maximum ratio of floor area to lot area, minimum lot sizes, minimum lot area for each dwelling unit or equivalent, minimum lot frontage, minimum setback dimensions of front, side and rear yards, minimum open space, and maximum height of structures, and all other dimensional requirements in the several districts as set forth in the Table of Dimensional Regulations, except as hereinafter provided. </p>
+      <table eId="sec_5.1__table_1" local:schedule="dimensional">
+       <tr>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p>District</p>
+        </td>
+        <td>
+         <p>Type of</p>
+        </td>
+        <td>
+         <p>Dimensions (in feet or square feet unless otherwise noted)</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p>Use</p>
+        </td>
+        <td>
+         <p>Max.</p>
+        </td>
+        <td>
+         <p>Min.</p>
+        </td>
+        <td>
+         <p>Min.</p>
+        </td>
+        <td>
+         <p>Min.</p>
+        </td>
+        <td>
+         <p>Front Yard Setbacks</p>
+        </td>
+        <td>
+         <p>Minimum</p>
+        </td>
+        <td>
+         <p>Min.</p>
+        </td>
+        <td>
+         <p>Minimum</p>
+        </td>
+        <td>
+         <p>Max.</p>
+        </td>
+        <td>
+         <p>Max.</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p>FAR</p>
+        </td>
+        <td>
+         <p>Lot Size</p>
+        </td>
+        <td>
+         <p>LA/DU</p>
+        </td>
+        <td>
+         <p>Frontage</p>
+        </td>
+        <td>
+         <p>Min.</p>
+        </td>
+        <td>
+         <p>Max.</p>
+        </td>
+        <td>
+         <p>Projections </p>
+        </td>
+        <td>
+         <p>Porches </p>
+        </td>
+        <td>
+         <p>Garages</p>
+        </td>
+        <td>
+         <p>Side Yard</p>
+        </td>
+        <td>
+         <p>Rear Yard</p>
+        </td>
+        <td>
+         <p>UOS /DU </p>
+        </td>
+        <td>
+         <p>Height</p>
+        </td>
+        <td>
+         <p>Stories</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>SUBURBAN</p>
+        </td>
+        <td>
+         <p>SSF</p>
+        </td>
+        <td>
+         <p>All permitted uses</p>
+        </td>
+        <td>
+         <p>0.35 </p>
+        </td>
+        <td>
+         <p>10000</p>
+        </td>
+        <td>
+         <p>10000</p>
+        </td>
+        <td>
+         <p>90**</p>
+        </td>
+        <td>
+         <p>25</p>
+        </td>
+        <td>
+         <p>----</p>
+        </td>
+        <td>
+         <p>22 </p>
+        </td>
+        <td>
+         <p>17 </p>
+        </td>
+        <td>
+         <p>30</p>
+        </td>
+        <td>
+         <p>10 SUM 25</p>
+        </td>
+        <td>
+         <p>25</p>
+        </td>
+        <td>
+         <p>750 </p>
+        </td>
+        <td>
+         <p>35</p>
+        </td>
+        <td>
+         <p>2.5</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>DISTRICTS</p>
+        </td>
+        <td>
+         <p>SMF</p>
+        </td>
+        <td>
+         <p>1, 2, and 3 Family Dwellings</p>
+        </td>
+        <td>
+         <p>0.75</p>
+        </td>
+        <td>
+         <p>20000</p>
+        </td>
+        <td>
+         <p>10000</p>
+        </td>
+        <td>
+         <p>90**</p>
+        </td>
+        <td>
+         <p>25</p>
+        </td>
+        <td>
+         <p>----</p>
+        </td>
+        <td>
+         <p>----</p>
+        </td>
+        <td>
+         <p>----</p>
+        </td>
+        <td>
+         <p>30</p>
+        </td>
+        <td>
+         <p>20</p>
+        </td>
+        <td>
+         <p>25</p>
+        </td>
+        <td>
+         <p>750 </p>
+        </td>
+        <td>
+         <p>40</p>
+        </td>
+        <td>
+         <p>3</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p>All other uses</p>
+        </td>
+        <td>
+         <p>0.75</p>
+        </td>
+        <td>
+         <p>20000</p>
+        </td>
+        <td>
+         <p>3000</p>
+        </td>
+        <td>
+         <p>40**</p>
+        </td>
+        <td>
+         <p>25</p>
+        </td>
+        <td>
+         <p>----</p>
+        </td>
+        <td>
+         <p>----</p>
+        </td>
+        <td>
+         <p>----</p>
+        </td>
+        <td>
+         <p>30</p>
+        </td>
+        <td>
+         <p>20</p>
+        </td>
+        <td>
+         <p>25</p>
+        </td>
+        <td>
+         <p>750 </p>
+        </td>
+        <td>
+         <p>40</p>
+        </td>
+        <td>
+         <p>3</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p>SMU</p>
+        </td>
+        <td>
+         <p>1, 2, and 3 Family Dwellings</p>
+        </td>
+        <td>
+         <p>2</p>
+        </td>
+        <td>
+         <p>20000</p>
+        </td>
+        <td>
+         <p>10000</p>
+        </td>
+        <td>
+         <p>90**</p>
+        </td>
+        <td>
+         <p>25</p>
+        </td>
+        <td>
+         <p>----</p>
+        </td>
+        <td>
+         <p>----</p>
+        </td>
+        <td>
+         <p>----</p>
+        </td>
+        <td>
+         <p>30</p>
+        </td>
+        <td>
+         <p>20</p>
+        </td>
+        <td>
+         <p>25</p>
+        </td>
+        <td>
+         <p>750 </p>
+        </td>
+        <td>
+         <p>40</p>
+        </td>
+        <td>
+         <p>3</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p>Other Residential Dwellings</p>
+        </td>
+        <td>
+         <p>2</p>
+        </td>
+        <td>
+         <p>20000</p>
+        </td>
+        <td>
+         <p>3000</p>
+        </td>
+        <td>
+         <p>40**</p>
+        </td>
+        <td>
+         <p>25</p>
+        </td>
+        <td>
+         <p>----</p>
+        </td>
+        <td>
+         <p>----</p>
+        </td>
+        <td>
+         <p>----</p>
+        </td>
+        <td>
+         <p>30</p>
+        </td>
+        <td>
+         <p>20</p>
+        </td>
+        <td>
+         <p>0†</p>
+        </td>
+        <td>
+         <p>300 </p>
+        </td>
+        <td>
+         <p>----</p>
+        </td>
+        <td>
+         <p>----</p>
+        </td>
+       </tr>
+       </table>
+      <p>----Denotes no dimensional requirement.</p>
+      <p>* Front setbacks in these districts shall be consistent with existing setbacks on the block.</p>
+      <p>† Side and rear yard setbacks in these districts must be at least 15 feet when abutting a residentially-zoned lot.</p>
+      <p>** Minimum residential frontage in these districts may be reduced by special permit under the provisions of Section 5.1.1 (7).</p>
+     </intro>
+     </section>
+    </article>
+   <article eId="chp_290__art_VI">
+    <num>VI</num>
+    <heading>General Regulations</heading>
+    <section eId="sec_6.1" refersTo="#dist_ssf #dist_smf #dist_tsf #dist_ttf #dist_tmf #dist_usf #dist_umf #dist_rr #dist_smu #dist_nb #dist_tmu #dist_dmu #dist_umu #dist_op #dist_li #dist_gi #dist_hrc #dist_inst #dist_pdmi #dist_aod #dist_mfoh #dist_mfom #dist_mfon">
+     <num>6.1</num>
+     <heading>Off-Street Parking</heading>
+     <subsection eId="sec_6.1__subsec_4">
+      <num>6.1.4</num>
+      <content>
+       <p>Table of Parking Requirements. Off-street parking facilities shall be provided as follows. All requirements based on square footage refer to gross floor area unless otherwise noted. The shared parking chart identifies the percentage of the established required parking spaces that must be provided for each time period in shared parking situations.</p>
+       <table eId="sec_6.1__subsec_4__table_2" local:schedule="parking">
+        <tr>
+         <th>
+          <p />
+         </th>
+         <th>
+          <p />
+         </th>
+         <th>
+          <p />
+         </th>
+         <th>
+          <p />
+         </th>
+         <th>
+          <p />
+         </th>
+         <th>
+          <p>Shared Parking Chart</p>
+         </th>
+        </tr>
+        <tr>
+         <th>
+          <p />
+         </th>
+         <th>
+          <p>Zone</p>
+         </th>
+         <th>
+          <p>Min. Parking Req.</p>
+         </th>
+         <th>
+          <p>Notes</p>
+         </th>
+         <th>
+          <p />
+         </th>
+         <th>
+          <p>Weekdays 8AM-5PM</p>
+         </th>
+         <th>
+          <p>Weekdays 6PM- 12AM</p>
+         </th>
+         <th>
+          <p>Weekdays 12AM- 6AM</p>
+         </th>
+         <th>
+          <p>Weekends 8AM- 5PM</p>
+         </th>
+         <th>
+          <p>Weekends 6PM- 12AM</p>
+         </th>
+         <th>
+          <p>Weekends 12AM- 6AM</p>
+         </th>
+        </tr>
+        <tr local:role="category">
+         <td>
+          <p>1. RESIDENTIAL USES</p>
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <p>a. Single-family detached dwelling occupied by not more than one family</p>
+         </td>
+         <td>
+          <p>Where Permitted</p>
+         </td>
+         <td>
+          <p>2 spaces per dwelling unit (du)*</p>
+         </td>
+         <td>
+          <p>plus 2 spaces for each curb cut above one per 10 dwelling units</p>
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p>60</p>
+         </td>
+         <td>
+          <p>100</p>
+         </td>
+         <td>
+          <p>100</p>
+         </td>
+         <td>
+          <p>80</p>
+         </td>
+         <td>
+          <p>100</p>
+         </td>
+         <td>
+          <p>100</p>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <p>b. Two family attached or semi-detached dwelling</p>
+         </td>
+         <td>
+          <p>Where Permitted</p>
+         </td>
+         <td>
+          <p>2 spaces per du*</p>
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <p>c. Multi-family dwelling including 3-6 units</p>
+         </td>
+         <td>
+          <p>DMU</p>
+         </td>
+         <td>
+          <p>0 spaces per du*</p>
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p>All other permitted zones</p>
+         </td>
+         <td>
+          <p>.75 spaces per bedroom or 2 spaces per du, whichever is greater* </p>
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <p>d. Multi-family dwelling including 7 or more units</p>
+         </td>
+         <td>
+          <p>DMU</p>
+         </td>
+         <td>
+          <p>0 spaces per du*</p>
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p>All other permitted zones</p>
+         </td>
+         <td>
+          <p>.75 spaces per bedroom or 2 spaces per du, whichever is greater* </p>
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <p>e. Townhouse Development including 3-6 units</p>
+         </td>
+         <td>
+          <p>Where Permitted</p>
+         </td>
+         <td>
+          <p>.75 spaces per bedroom or 2 spaces per du, whichever is greater* </p>
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <p>f. Townhouse Development including 7 or more units</p>
+         </td>
+         <td>
+          <p>Where Permitted</p>
+         </td>
+         <td>
+          <p>.75 spaces per bedroom or 2.2 spaces per du, whichever is greater* </p>
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <p>g. One or two dwelling units in a building with a legal non-residential use on the ground floor.</p>
+         </td>
+         <td>
+          <p>DMU</p>
+         </td>
+         <td>
+          <p>0 spaces per du*</p>
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p>All other permitted zones</p>
+         </td>
+         <td>
+          <p>2 spaces per du*</p>
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+         <td>
+          <p />
+         </td>
+        </tr>
+       </table>
+       </content>
+     </subsection>
+     </section>
+    </article>
+   <article eId="chp_290__art_XII">
+    <num>XII</num>
+    <heading>Table of Uses</heading>
+    <section eId="sec_12" local:derivedFrom="article-XII" refersTo="#dist_ssf #dist_smf #dist_tsf #dist_ttf #dist_tmf #dist_usf #dist_umf #dist_rr #dist_smu #dist_nb #dist_tmu #dist_dmu #dist_umu #dist_op #dist_li #dist_gi #dist_hrc #dist_inst #dist_aod #dist_mfoh #dist_mfom #dist_mfon #dist_dod">
+     <num>12</num>
+     <heading>Table of Uses</heading>
+     <content>
+      <table eId="sec_12__table_24" local:schedule="use">
+       <tr>
+        <th>
+         <p>District Type:</p>
+        </th>
+        <th>
+         <p>Suburban</p>
+        </th>
+        <th>
+         <p>Traditional Neighborhood</p>
+        </th>
+        <th>
+         <p>Urban</p>
+        </th>
+        <th>
+         <p>Special Purpose</p>
+        </th>
+        <th>
+         <p>Industrial</p>
+        </th>
+       </tr>
+       <tr>
+        <th>
+         <p>Districts:</p>
+        </th>
+        <th>
+         <p>SSF</p>
+        </th>
+        <th>
+         <p>SMF</p>
+        </th>
+        <th>
+         <p>SMU</p>
+        </th>
+        <th>
+         <p>RR</p>
+        </th>
+        <th>
+         <p>TSF</p>
+        </th>
+        <th>
+         <p>TTF</p>
+        </th>
+        <th>
+         <p>TMF</p>
+        </th>
+        <th>
+         <p>TMU</p>
+        </th>
+        <th>
+         <p>NB</p>
+        </th>
+        <th>
+         <p>USF</p>
+        </th>
+        <th>
+         <p>UMF</p>
+        </th>
+        <th>
+         <p>UMU</p>
+        </th>
+        <th>
+         <p>DMU</p>
+        </th>
+        <th>
+         <p>HRC</p>
+        </th>
+        <th>
+         <p>INST</p>
+        </th>
+        <th>
+         <p>OP</p>
+        </th>
+        <th>
+         <p>LI</p>
+        </th>
+        <th>
+         <p>GI</p>
+        </th>
+       </tr>
+       <tr local:role="category">
+        <td>
+         <p>12.1. RESIDENTIAL USES </p>
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>a. One detached dwelling unit on a lot occupied by not more than one family</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>b. Two detached or attached dwelling units on a lot occupied by not more than one family each</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>Y+</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N*</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>c. Three (3) dwelling units on one lot (in any combination of single-family detached dwelling units, attached or semi-detached dwelling units, multi-family structures, or as a part of a mixed-use project with other uses allowed in the district, including townhouse developments)</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>PB</p>
+        </td>
+        <td>
+         <p>PB</p>
+        </td>
+        <td>
+         <p>PB* *</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>PB</p>
+        </td>
+        <td>
+         <p>Y**</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>PB**</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>d. Four to six (4-6) dwelling units on one lot (in any combination of single-family detached dwelling units, attached or semi-detached dwelling units, multi-family structures, townhouses, or as a part of a mixed-use project with other uses allowed in the district, including townhouse developments)</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>PB</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>PB</p>
+        </td>
+        <td>
+         <p>PB</p>
+        </td>
+        <td>
+         <p>PB* *</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>PB</p>
+        </td>
+        <td>
+         <p>Y**</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>PB**</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>e. Seven to ten (7-10) units on one lot (in any combination of single-family detached dwelling units, attached or semi-detached dwelling units, multi-family structures, or as a part of a mixed-use project with other uses allowed in the district, including townhouse developments)</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>Y^</p>
+        </td>
+        <td>
+         <p>PB^</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>PB^</p>
+        </td>
+        <td>
+         <p>PB** ^</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>Y^</p>
+        </td>
+        <td>
+         <p>PB^</p>
+        </td>
+        <td>
+         <p>Y**^</p>
+        </td>
+        <td>
+         <p>SP**^</p>
+        </td>
+        <td>
+         <p>PB**^</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>f. Eleven (11) or more dwelling units on one lot (in any combination of single-family detached dwelling units, attached or semi-detached dwelling units, multi-family structures, or as a part of a mixed use project with other uses allowed in the district, including townhouse developments) </p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>Y^</p>
+        </td>
+        <td>
+         <p>PB^</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>PB^</p>
+        </td>
+        <td>
+         <p>PB** ^</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>Y^</p>
+        </td>
+        <td>
+         <p>PB^</p>
+        </td>
+        <td>
+         <p>SP**^</p>
+        </td>
+        <td>
+         <p>SP**^</p>
+        </td>
+        <td>
+         <p>PB**^</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>g. Reserved</p>
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>h. Reserved</p>
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>i. One or two dwelling units in a building with a legal non-residential use on the ground floor.</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>j. Senior Congregate Housing, including, but not limited to, assisted living facilities.</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y^</p>
+        </td>
+        <td>
+         <p>SP^</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>SP^</p>
+        </td>
+        <td>
+         <p>Y^</p>
+        </td>
+        <td>
+         <p>Y^</p>
+        </td>
+        <td>
+         <p>SP^</p>
+        </td>
+        <td>
+         <p>SP^</p>
+        </td>
+        <td>
+         <p>Y^</p>
+        </td>
+        <td>
+         <p>Y^</p>
+        </td>
+        <td>
+         <p>SP^</p>
+        </td>
+        <td>
+         <p>SP^</p>
+        </td>
+        <td>
+         <p>SP^</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>k. Trailer.</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>l. Non-family accommodations:</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+       </tr>
+       </table>
+      <p>* Except permitted accessory unit by special permit (see "Accessory Uses" section).</p>
+      <p>** Townhouse developments are not allowed in the NB, DMU, HRC or INST districts.</p>
+      <p>+  See also Section 5.2.2. ++ </p>
+      <p>^See Section 11.3.10 </p>
+      <p>** Townhouse developments are not allowed in the NB, DMU, HRC or INST districts.</p>
+      <p>\</p>
+      <p>* Indicates that a SP with the Planning Board is required if a new office, center or clinic is looking to locate within the ground floor of a structure – See Sec. 9.3 for information regarding the Downtown Overlay District </p>
+      </content>
+    </section>
+   </article>
+   <article eId="chp_290__art_XIII">
+    <num>XIII</num>
+    <heading>Table of Accessory Uses</heading>
+    <section eId="sec_13" local:derivedFrom="article-XIII" refersTo="#dist_ssf #dist_smf #dist_tsf #dist_ttf #dist_tmf #dist_usf #dist_umf #dist_rr #dist_smu #dist_nb #dist_tmu #dist_dmu #dist_umu #dist_op #dist_li #dist_gi #dist_hrc #dist_inst">
+     <num>13</num>
+     <heading>Table of Accessory Uses</heading>
+     <content>
+      <table eId="sec_13__table_35" local:schedule="accessory">
+       <tr>
+        <th>
+         <p>District Type:</p>
+        </th>
+        <th>
+         <p>Suburban</p>
+        </th>
+        <th>
+         <p>Traditional Neighborhood</p>
+        </th>
+        <th>
+         <p>Urban</p>
+        </th>
+        <th>
+         <p>Special Purpose</p>
+        </th>
+        <th>
+         <p>Industrial</p>
+        </th>
+       </tr>
+       <tr>
+        <th>
+         <p>Districts:</p>
+        </th>
+        <th>
+         <p>SSF</p>
+        </th>
+        <th>
+         <p>SMF</p>
+        </th>
+        <th>
+         <p>SMU</p>
+        </th>
+        <th>
+         <p>RR</p>
+        </th>
+        <th>
+         <p>TSF</p>
+        </th>
+        <th>
+         <p>TTF</p>
+        </th>
+        <th>
+         <p>TMF</p>
+        </th>
+        <th>
+         <p>TMU</p>
+        </th>
+        <th>
+         <p>NB</p>
+        </th>
+        <th>
+         <p>USF</p>
+        </th>
+        <th>
+         <p>UMF</p>
+        </th>
+        <th>
+         <p>UMU</p>
+        </th>
+        <th>
+         <p>DMU</p>
+        </th>
+        <th>
+         <p>HRC</p>
+        </th>
+        <th>
+         <p>INST</p>
+        </th>
+        <th>
+         <p>OP</p>
+        </th>
+        <th>
+         <p>LI</p>
+        </th>
+        <th>
+         <p>GI</p>
+        </th>
+       </tr>
+       <tr>
+        <th>
+         <p />
+        </th>
+       </tr>
+       <tr local:role="category">
+        <td>
+         <p>ACCESSORY USES</p>
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+        <td>
+         <p />
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>a. The renting of rooms or the furnishing of table board by a resident owner to not more than two (2) nontransient roomers or boarders</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>b. The renting of rooms or the furnishing of table board to more than two (2) nontransient roomers or boarders as an accessory use</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>c. Provision of a garage or parking space for occupants, employees, customers, or visitors</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>d. In multifamily dwellings, hospitals or hotels with more than thirty (30) sleeping rooms, a newsstand, barbershop, dining room or similar service for occupants thereof</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>e. A parking area, as an accessory use, located within 1000 feet of the primary use and for the parking of passenger cars of employees, customers or guests of commercial or institutional establishments,</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>f. Parking or allowing to stand any motor vehicle and/or motor vehicle attachment (excluding recreational vehicles) having a gross vehicle weight of twelve thousand (12,000) pounds or more, or exceeding 24 feet in length, or having three (3) or more axles, for more than one-half (1/2) hour, on any day, at any time</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>N</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+        <td>
+         <p>SP</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>g. Temporary building or use incidental to a building development</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         <p>h. Home occupation per section 4.3.3</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+        <td>
+         <p>Y</p>
+        </td>
+       </tr>
+       </table>
+     </content>
+    </section>
+    </article>
+  </body>
+ </local:instrument>
+</local:code>
